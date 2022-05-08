@@ -29,3 +29,5 @@
 |やねうら王mini 公式 (解説記事等)| http://yaneuraou.yaneu.com/YaneuraOu_Mini/|
 |やねうら王Twitter | https://twitter.com/yaneuraou|
 |やねうら王公式ちゃんねる(YouTube) | https://www.youtube.com/c/yanechan|
+
+また、やねうら王公式ブログでは、コンピュータ将棋に関する情報を大量に発信していますので、やねうら王に興味がなくとも、コンピュータ将棋の開発をしたいなら、非常に参考になると思います。
