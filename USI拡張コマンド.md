@@ -4,7 +4,7 @@
 
 思考エンジンは、GUI側(将棋所やShogiGUIなどのこと)と、USIプロトコルという仕様に基づいてやりとりを行います。
 
-- USIプロトコルの仕様について : [USIプロトコル](http://shogidokoro.starfree.jp/usi.html)
+- USIプロトコルの仕様について : [USIプロトコル](http://shogidokoro.starfree.jp/usi.html)(⚠外部サイト)
 
 ところが、このUSIプロトコルだけでは機能が色々と不足しているため、やねうら王では独自にいくつかUSIプロトコルを拡張しています。
 
